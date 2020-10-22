@@ -11,7 +11,7 @@ We wanted to have an link:https://angular.io[Angular] component that can fit our
 The table should be:
 
 * easy to use
-* came with as many out-of-the-box features as we can fit
+* many out-of-the-box features as we can fit
 ** multi-select rows
 ** master-detail
 *** default template displays a small table with the properties not shown in the main table
