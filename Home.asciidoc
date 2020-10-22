@@ -1,1 +1,26 @@
-= Welcome to the icell-data-table wiki!
+= Welcome to the i-Cell Data Table Wiki!
+
+== History
+
+We have tried, many open-source and enterprise solution for our data tables, but in the end we decided to implement our own solution and make it public.
+
+== Main Concept
+
+We wanted to have an link:https://angular.io[Angular] component that can fit our ideas, so we choose to implement a generic data table using link:https://material.angular.io/cdk[CDK] provided by the link:https://angular.io[Angular] team.
+
+The table should be:
+
+* easy to use
+* came with as many out-of-the-box features as we can fit
+** multi-select rows
+** master-detail
+*** default template displays a small table with the properties not shown in the main table
+*** template can be overriden with custom `ng-template`
+** column select
+** server-side data-source usage
+** client-side data-source usage
+** fit paging to link:https://github.com/i-Cell-Mobilsoft-Open-Source/coffee[coff:ee]
+** cell templating
+*** get more out of your cells
+*** define `valueFormatter` and `valueGetters` directly in your `columnSettings`
+*** create a custom component that will receive contextual information
