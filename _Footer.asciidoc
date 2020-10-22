@@ -1,0 +1,2 @@
+image:https://icell.hu/wp-content/themes/icell/assets/img/icell_logo-02-02.png[i-Cell Mobilsoft Zrt.]
+Copyright (c) 2020 i-Cell Mobilsoft Zrt.
